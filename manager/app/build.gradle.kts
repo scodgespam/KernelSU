@@ -61,7 +61,7 @@ val baseCFlags = listOf(
 val baseCppFlags = baseCFlags + "-fno-rtti"
 
 android {
-    namespace = "scodge.arun.fork"
+    namespace = "me.weishu.kernelsu"
 
     buildTypes {
         debug {
